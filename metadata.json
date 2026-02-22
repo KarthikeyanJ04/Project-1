@@ -1,0 +1,5 @@
+{
+  "name": "NextDNS Web Client",
+  "description": "A powerful, responsive web interface for managing NextDNS configurations, viewing analytics, and monitoring logs.",
+  "requestFramePermissions": []
+}
